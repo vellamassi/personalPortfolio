@@ -10,7 +10,7 @@
         "dev": "vite",
         "build": "tsc -b && vite build",
         "lint": "eslint .",
-        "lint:styles": "stylelint \"src/**/*.{css,scss}\"",
+        "lint:styles": "stylelint \"src/**/*.{css,scss}\" --allow-empty-input",
         "format:check": "prettier --check .",
         "format": "prettier --write .",
         "preview": "vite preview"
