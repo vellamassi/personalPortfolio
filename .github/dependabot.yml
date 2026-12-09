@@ -1,15 +1,15 @@
 version: 2
 
 updates:
-  - package-ecosystem: "npm"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 5
+    - package-ecosystem: 'npm'
+      directory: '/'
+      schedule:
+          interval: 'weekly'
+      open-pull-requests-limit: 5
 
-    groups:
-      development-dependencies:
-        dependency-type: "development"
+      groups:
+          development-dependencies:
+              dependency-type: 'development'
 
-      production-dependencies:
-        dependency-type: "production"
+          production-dependencies:
+              dependency-type: 'production'
